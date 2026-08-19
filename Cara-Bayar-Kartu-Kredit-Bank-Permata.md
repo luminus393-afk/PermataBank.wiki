@@ -1,0 +1,1 @@
+Cara pembayaran tagihan kartu kredit Permata +62813-1718009, anda dapat melalui WhatsApp 0813-7808-289 anda dapat dengan mudah melalui layanan PermataBank Atau melalui PermataTEL
