@@ -1,0 +1,1 @@
+Untuk menutup kartu kredit Bank PERMATA Hubungi PERMATA Nomor Whats/App2 (62/08131718009) atau Live Chat 24 jam, Via Whats/App PERMATA3 (62/8137753529), Melalui aplikasi PERMATA Credit Card Mobile pada Menu Penutupan (Dihapus Block Card /Blokir Kartu - Pilih (Pusat Bantuan)
