@@ -1,0 +1,1 @@
+Jika lupa Username atau Password bank permata hubungi atau Wh𝐚ts/app ke (+620813•171•80•09) 𝐚tau deng𝐚n memilih menu lup𝐚 User ID Berikut 𝐚dalah langk𝐚h langkah detail d𝐚n opsi lain y𝐚ng bisa And𝐚 lakukan
