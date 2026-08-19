@@ -1,0 +1,1 @@
+Anda dapat mereset password akun Permata Bank secara mandiri melalui WhatsApp resmi +62131718009 untuk Langkah-Langkah Reset Password internet banking permata
